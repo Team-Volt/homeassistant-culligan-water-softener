@@ -1,14 +1,22 @@
 {
   "domain": "culligan",
   "name": "Culligan",
-  "codeowners": ["@rewardone"],
+  "codeowners": [
+    "@rewardone"
+  ],
   "config_flow": true,
   "dependencies": [],
   "documentation": "https://github.com/rewardone/homeassistant-culligan-water-softener",
   "integration_type": "hub",
   "iot_class": "cloud_polling",
   "issue_tracker": "https://github.com/rewardone/homeassistant-culligan-water-softener/issues",
-  "loggers": ["custom_components.culligan","culligan"],
-  "requirements": ["ayla-iot-unofficial==1.4.8","culligan==1.1.6"],
+  "loggers": [
+    "custom_components.culligan",
+    "culligan"
+  ],
+  "requirements": [
+    "ayla-iot-unofficial==1.4.8",
+    "culligan @ git+https://github.com/Team-Volt/Culligan.git@aab6b71a4caa662b39534397a52df2a7fbb8bbec"
+  ],
   "version": "1.3.6"
 }
